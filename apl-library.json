@@ -1,20 +1,20 @@
 {
-  "name": "binapy",
-  "package": "binapy",
-  "version": "1.0.0",
-  "title": "مكتبة binapy — مكتبة binapy للغة APL للغة APL",
-  "description": "مكتبة binapy للغة APL. كلمات عربية للغة APL تلف حزمة binapy.",
-  "entry": "binapy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "binapy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "binapy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-binapy"
+ "name": "binapy",
+ "package": "binapy",
+ "version": "1.0.0",
+ "title": "مكتبة binapy للغة APL",
+ "description": "مكتبة binapy للغة APL. كلمات عربية للغة APL تلف حزمة binapy.",
+ "entry": "binapy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "binapy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "binapy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-binapy"
 }
